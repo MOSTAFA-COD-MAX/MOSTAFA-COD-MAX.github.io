@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mostafa_cod_max.twa",
+        "sha256_cert_fingerprints": ["AD:78:8D:78:34:2D:63:AB:9E:59:71:3A:03:19:82:9C:C4:77:AD:99:1A:E8:F5:2E:11:37:59:D8:E6:F9:6B:AF"]
+      }
+    }]
